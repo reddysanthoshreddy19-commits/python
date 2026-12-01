@@ -1,0 +1,11 @@
+planting_id,bed_id,plant_name,category,variety,sow_date,days_to_harvest,quantity,status,harvest_date,yield_kg,notes,gardener
+X001,B001,Pumpkin,Vegetable,Local,2026-11-06,90,3,Growing,,0,Valid row,Ravi
+X002,B099,Cabbage,Vegetable,,2026-02-30,60,5,Growing,,0,Bad bed + impossible date,
+X003,B002,Thyme,Spice,,2026-11-26,60,5,Sown,,0,Unknown category,
+X004,B003,Spinach,Leafy Green,,2026-11-26,abc,5,Sown,,0,Days not a number,
+X005,B004,Carrot,Vegetable,,2026-11-26,70,-4,Sown,,0,Negative quantity,
+X006,B005,Beetroot,Vegetable,,2026-12-06,60,5,Growing,,0,Growing but sow date in future,
+X007,B001,Tomato,Vegetable,,2026-08-28,75,4,Harvested,,8,Harvested without date,
+X008,B006,,Flower,,2026-11-26,60,5,Sown,,0,Missing plant name,
+X009,B007,Peas,Legume,,2026-11-16,65,10,Growing,,3.5,Yield on unharvested crop,
+X010,B002,Lemongrass,herb,,2026-11-11,100,2,growing,,,Lower-case values are auto-fixed,Meera

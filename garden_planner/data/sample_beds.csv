@@ -1,0 +1,9 @@
+bed_id,name,location,size_sqm,sunlight,soil_type,notes
+B001,Sunny Corner,North Plot,12.0,Full Sun,Loam,Best bed for tomatoes
+B002,Herb Spiral,Entrance,4.5,Full Sun,Sandy,Raised stone spiral
+B003,Shade Patch,Under Neem Tree,8.0,Partial Shade,Clay,
+B004,Raised Bed A,South Plot,6.0,Full Sun,Compost Mix,Kids' club bed
+B005,Raised Bed B,South Plot,6.0,Full Sun,Compost Mix,
+B006,Flower Border,Fence Line,10.0,Partial Shade,Loam,Pollinator strip
+B007,Legume Row,East Plot,15.0,Full Sun,Silt,Rotation: legumes this season
+B008,Small Pot Bed,Terrace,1.0,Full Shade,Compost Mix,Tiny trial bed

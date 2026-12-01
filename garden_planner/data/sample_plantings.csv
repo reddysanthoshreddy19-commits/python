@@ -1,0 +1,47 @@
+planting_id,bed_id,plant_name,category,variety,sow_date,days_to_harvest,quantity,status,harvest_date,yield_kg,notes,gardener,created_on
+P001,B001,Tomato,Vegetable,Heirloom,2026-09-30,75,2,Growing,,0.0,,Kiran,2026-09-30
+P002,B001,Brinjal,Vegetable,Organic,2026-12-12,80,20,Planned,,0.0,,Anita,2026-11-26
+P003,B005,Okra,Vegetable,,2026-02-15,55,18,Harvested,2026-04-17,10.93,Good harvest,Anita,2026-02-15
+P004,B001,Chilli,Vegetable,Heirloom,2026-06-02,90,15,Harvested,2026-09-04,4.01,Shared with volunteers,Sameer,2026-06-02
+P005,B005,Carrot,Vegetable,Organic,2026-05-12,70,3,Harvested,2026-07-22,0.28,Excellent quality,Ravi,2026-05-12
+P006,B005,Radish,Vegetable,Hybrid,2026-12-13,30,20,Planned,,0.0,,Ravi,2026-11-26
+P007,B003,Spinach,Leafy Green,Hybrid,2026-04-03,40,4,Harvested,2026-05-16,0.43,Shared with volunteers,Ravi,2026-04-03
+P008,B003,Fenugreek (Methi),Leafy Green,Local,2026-07-19,30,10,Harvested,2026-08-22,0.39,,Meera,2026-07-19
+P009,B003,Lettuce,Leafy Green,Local,2026-06-13,45,12,Harvested,2026-07-22,2.24,Excellent quality,Kiran,2026-06-13
+P010,B008,Coriander,Herb,Organic,2026-04-01,40,4,Harvested,2026-05-07,0.09,Excellent quality,Joseph,2026-04-01
+P011,B002,Basil,Herb,,2026-09-12,60,7,Harvested,2026-11-05,0.79,Good harvest,Joseph,2026-09-12
+P012,B002,Mint,Herb,Organic,2026-03-27,90,3,Harvested,2026-07-04,0.72,Good harvest,Ravi,2026-03-27
+P013,B002,Curry Leaf,Herb,Heirloom,2026-09-02,180,5,Growing,,0.0,Neem oil spray applied,Ravi,2026-09-02
+P014,B004,Strawberry,Fruit,,2026-09-28,100,10,Growing,,0.0,Staked plants,Meera,2026-09-28
+P015,B007,Watermelon,Fruit,Heirloom,2026-02-23,85,6,Failed,,0.0,Seeds did not germinate,Meera,2026-02-23
+P016,B007,Papaya,Fruit,Local,2026-06-17,270,2,Growing,,0.0,Added compost,Lakshmi,2026-06-17
+P017,B006,Marigold,Flower,,2026-12-30,60,9,Planned,,0.0,,Ravi,2026-11-26
+P018,B006,Sunflower,Flower,Hybrid,2026-02-13,80,19,Harvested,2026-05-12,4.6,Sold at weekend market,Meera,2026-02-13
+P019,B006,Zinnia,Flower,Hybrid,2026-05-14,65,19,Harvested,2026-07-26,0.0,Some pest damage on leaves,Sameer,2026-05-14
+P020,B007,Green Beans,Legume,Heirloom,2026-07-27,55,4,Harvested,2026-09-12,0.78,,Anita,2026-07-27
+P021,B007,Peas,Legume,Local,2026-10-16,65,9,Growing,,0.0,,Anita,2026-10-16
+P022,B007,Cowpea,Legume,Organic,2026-02-02,70,10,Harvested,2026-04-12,2.87,Sold at weekend market,Kiran,2026-02-02
+P023,B001,Tomato,Vegetable,Local,2026-04-25,75,5,Harvested,2026-07-24,7.97,,Joseph,2026-04-25
+P024,B001,Brinjal,Vegetable,Organic,2026-09-27,80,3,Growing,,0.0,Added compost,Lakshmi,2026-09-27
+P025,B005,Okra,Vegetable,,2026-08-20,55,8,Harvested,2026-10-13,5.82,Good harvest,,2026-08-20
+P026,B004,Chilli,Vegetable,Local,2026-08-24,90,19,Growing,,0.0,Added compost,Anita,2026-08-24
+P027,B004,Carrot,Vegetable,Organic,2026-04-30,70,15,Failed,,0.0,Waterlogging after heavy rain,,2026-04-30
+P028,B005,Radish,Vegetable,Organic,2026-04-03,30,2,Harvested,2026-05-17,0.25,Excellent quality,Sameer,2026-04-03
+P029,B003,Spinach,Leafy Green,Hybrid,2026-10-23,40,6,Growing,,0.0,,Sameer,2026-10-23
+P030,B003,Fenugreek (Methi),Leafy Green,Local,2026-03-09,30,12,Failed,,0.0,Waterlogging after heavy rain,Anita,2026-03-09
+P031,B003,Lettuce,Leafy Green,Local,2026-12-03,45,18,Planned,,0.0,,Meera,2026-11-26
+P032,B002,Coriander,Herb,Local,2026-11-01,40,7,Growing,,0.0,,Kiran,2026-11-01
+P033,B002,Basil,Herb,,2026-08-09,60,7,Harvested,2026-10-10,0.54,Sold at weekend market,Lakshmi,2026-08-09
+P034,B002,Mint,Herb,Organic,2026-10-15,90,5,Growing,,0.0,Watering daily,Lakshmi,2026-10-15
+P035,B002,Curry Leaf,Herb,Local,2026-09-15,180,2,Growing,,0.0,Staked plants,Kiran,2026-09-15
+P036,B004,Strawberry,Fruit,Heirloom,2026-02-16,100,9,Harvested,2026-06-07,3.48,,Sameer,2026-02-16
+P037,B007,Watermelon,Fruit,Heirloom,2026-09-14,85,19,Growing,,0.0,Staked plants,Ravi,2026-09-14
+P038,B007,Papaya,Fruit,,2026-08-06,270,5,Growing,,0.0,Staked plants,Meera,2026-08-06
+P039,B006,Marigold,Flower,,2026-10-26,60,10,Growing,,0.0,Watering daily,,2026-10-26
+P040,B006,Sunflower,Flower,Local,2026-09-16,80,10,Growing,,0.0,Staked plants,Anita,2026-09-16
+P041,B006,Zinnia,Flower,,2026-09-25,65,16,Growing,,0.0,Watering daily,Joseph,2026-09-25
+P042,B007,Green Beans,Legume,Local,2026-09-07,55,19,Harvested,2026-10-25,4.65,Good harvest,Lakshmi,2026-09-07
+P043,B008,Microgreens,Leafy Green,Mixed,2026-11-25,1,1,Sown,,0.0,Boundary: minimum days-to-harvest (1),Meera,2026-11-26
+P044,B008,Coriander,Herb,Local,2026-11-06,40,40,Growing,,0.0,Edge: crowded tiny bed (40 plants on 1 m²),Ravi,2026-11-26
+P045,B007,Mango Sapling,Fruit,Banganapalli,2026-10-27,365,1,Growing,,0.0,Boundary: maximum days-to-harvest (365),Joseph,2026-11-26
+P046,B001,Tomato,Vegetable,Cherry,2026-08-18,75,6,Harvested,2026-09-17,0.0,Edge: harvested but yield not recorded,Anita,2026-11-26
